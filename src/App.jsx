@@ -71,23 +71,25 @@ const links = [
 
 function App() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-[#367C2B] via-[#2f6f25] to-[#183d12] flex justify-center px-4 py-6 sm:px-6 md:px-8 lg:px-10">
+    <div className="min-h-screen bg-gradient-to-br from-[#367C2B] via-[#2f6f25] to-[#183d12] py-8 px-4">
       <div
         className="
           w-full
-          max-w-md
-          sm:max-w-lg
-          md:max-w-xl
-          lg:max-w-2xl
-          xl:max-w-2xl
-          bg-white
+          mx-auto
           rounded-3xl
+          bg-white
           shadow-2xl
           overflow-hidden
+
+          max-w-[95%]
+          sm:max-w-[90%]
+          md:max-w-[750px]
+          lg:max-w-[650px]
+          xl:max-w-[650px]
         "
       >
         {/* Header */}
-        <div className="bg-[#367C2B] px-6 py-8 sm:px-8 sm:py-10 text-center">
+        <div className="bg-[#367C2B] text-center px-6 py-8 md:px-8 md:py-10">
           <div
             className="
               mx-auto
@@ -95,10 +97,10 @@ function App() {
               sm:w-28 sm:h-28
               md:w-36 md:h-36
               rounded-full
+              overflow-hidden
               border-4
               border-[#FFDE00]
-              overflow-hidden
-              shadow-xl
+              shadow-lg
             "
           >
             <img
@@ -108,17 +110,17 @@ function App() {
             />
           </div>
 
-          <h1 className="mt-5 text-2xl sm:text-3xl md:text-4xl font-bold text-white">
+          <h1 className="mt-5 font-bold text-white text-2xl sm:text-3xl md:text-4xl">
             John Deere Cambodia
           </h1>
 
-          <p className="mt-2 text-sm sm:text-base md:text-lg text-green-100">
+          <p className="mt-2 text-green-100 text-sm sm:text-base md:text-lg">
             Kim Oir Social Media Links
           </p>
         </div>
 
-        {/* Social Links */}
-        <div className="p-4 sm:p-5 md:p-6 space-y-3 sm:space-y-4">
+        {/* Links */}
+        <div className="p-4 md:p-6 space-y-4">
           {links.map((item, index) => (
             <a
               key={index}
@@ -127,39 +129,35 @@ function App() {
               rel="noopener noreferrer"
               className={`
                 ${item.color}
+                w-full
                 flex
                 items-center
-                gap-3
-                sm:gap-4
+                gap-4
                 rounded-2xl
                 px-4
-                py-3
-                sm:px-5
-                sm:py-4
+                py-4
                 md:px-6
                 md:py-5
                 text-white
                 transition-all
                 duration-300
-                hover:scale-[1.02]
+                hover:-translate-y-1
                 hover:shadow-xl
                 active:scale-95
               `}
             >
               <div
                 className="
+                  flex-shrink-0
                   flex
-                  h-11 w-11
-                  sm:h-12 sm:w-12
-                  md:h-14 md:w-14
                   items-center
                   justify-center
+                  w-11 h-11
+                  md:w-14 md:h-14
                   rounded-full
                   bg-white/20
                   text-lg
-                  sm:text-xl
                   md:text-2xl
-                  flex-shrink-0
                 "
               >
                 {item.icon}
@@ -168,10 +166,11 @@ function App() {
               <span
                 className="
                   flex-1
+                  text-left
+                  font-semibold
                   text-sm
                   sm:text-base
                   md:text-lg
-                  font-semibold
                   leading-snug
                   break-words
                 "
@@ -183,7 +182,7 @@ function App() {
         </div>
 
         {/* Footer */}
-        <div className="border-t bg-gray-50 py-4 sm:py-5 text-center">
+        <div className="border-t bg-gray-50 py-5 text-center">
           <p className="text-xs sm:text-sm text-gray-500">
             © 2026 John Deere Cambodia
           </p>
