@@ -32,6 +32,12 @@ const links = [
     color: "bg-red-600",
   },
   {
+    name: "គីម​ ជំនួយទិញលក់ YouTube",
+    icon: <FaYoutube />,
+    url: "https://www.youtube.com/@KimRavy-t2v",
+    color: "bg-red-600",
+  },
+  {
     name: "Kim Oir TikTok",
     icon: <FaTiktok />,
     url: "https://www.tiktok.com/@kimjd101?_r=1&_t=ZS-986neuAz6mW",
@@ -47,6 +53,12 @@ const links = [
     name: "គីម ជំនួយទិញលក់ TikTok",
     icon: <FaTiktok />,
     url: "https://www.tiktok.com/@jomnuytinhlok2426?_r=1&_t=ZS-986neB9rsbx",
+    color: "bg-black",
+  },
+  {
+    name: "JD Cambodia TikTok",
+    icon: <FaTiktok />,
+    url: "https://www.tiktok.com/@kh.sale.tractor?_r=1&_t=ZS-988XFYujtfp",
     color: "bg-black",
   },
   {
